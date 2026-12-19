@@ -1,0 +1,5 @@
+<svg viewBox="0 0 256 256" width="512" height="512" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="0" width="256" height="256" fill="#f6f5f3"/>
+  <title>Picket</title>
+  <desc>A black type block with a P-shaped opening extending through its bottom edge.</desc>
+  <path fill="currentColor" d="M40 16H216Q240 16 240 40V216Q240 240 216 240H112V150H178Q196 150 196 132V78Q196 60 178 60H78Q60 60 60 78V240H40Q16 240 16 216V40Q16 16 40 16ZM106 94H146Q152 94 152 100V116Q152 122 146 122H106Q100 122 100 116V100Q100 94 106 94Z"></path>
+</svg>
