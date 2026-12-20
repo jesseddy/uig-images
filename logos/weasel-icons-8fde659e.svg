@@ -1,0 +1,12 @@
+<svg viewBox="0 0 64 64" width="512" height="512" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#292925" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><rect x="0" y="0" width="64" height="64" fill="#faf9f6"/>
+  <g fill="#292925" stroke="none">
+    <path data-part="left-eye" d="M23.1 31.8Q25.6 30.9 25.8 34Q25.7 36.8 23.6 36.5Q21.9 35.3 23.1 31.8Z"></path>
+    <path data-part="right-eye" d="M40.6 31Q42.5 30.9 42.8 33.3Q42.8 35.5 40.9 35.6Q39.4 34.4 40.6 31Z"></path>
+    <path data-part="nose" d="M25 40Q32 36 40 39Q45 42 39 47L35 50Q32 52 28 48Q21 44 25 40Z"></path>
+  </g>
+  <g data-part="apple">
+    <path fill="#a84e3b" d="M25 9Q30 6 33 10Q39 8 41 13Q43 18 38 23Q35 26 32 24Q28 26 25 22Q20 16 25 9Z" stroke-width="2.5"></path>
+    <path d="M32 10Q30 6 32 3" stroke-width="2.3"></path>
+    <path d="M34 7Q39 3 41 6Q38 9 34 7Z" fill="#fff" stroke-width="1.8"></path>
+  </g>
+</svg>
