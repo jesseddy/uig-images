@@ -1,0 +1,13 @@
+<svg viewBox="0 0 46.956 46.956" width="512" height="512" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    /* Adapt to the browser-tab background: dark mark on light chrome,
+       white mark on dark-mode chrome — so the Roundicons logo stays
+       visible in any browser theme. */
+    path { fill: #0a0a0a; }
+    @media (prefers-color-scheme: dark) { path { fill: #ffffff; } }
+  </style>
+  <g id="round-icons-logo">
+    <path d="M24.811,15.547a12.141,12.141,0,0,0-9.266,9.275A12.349,12.349,0,0,0,27.579,39.911H37.634l-8.041-8.1a4.72,4.72,0,1,1,2.335-2.317l7.984,8.045V27.513h0a12.349,12.349,0,0,0-15.1-11.966" transform="translate(-4.101 -4.101)"></path>
+    <path d="M23.477,0a23.478,23.478,0,0,0-16.6,40.079,23.478,23.478,0,1,0,33.2-33.2A23.323,23.323,0,0,0,23.477,0m0,42.559A19.079,19.079,0,0,1,5.786,16.331l3.233,1.308A15.689,15.689,0,0,1,17.638,9.02L16.331,5.786a19.081,19.081,0,1,1,7.146,36.773" transform="translate(0 0)"></path>
+  </g>
+</svg>
