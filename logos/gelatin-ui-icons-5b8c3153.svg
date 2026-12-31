@@ -1,0 +1,12 @@
+<svg viewBox="60 65 905 905" width="512" height="512" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .band { fill: #2a2a30 } .body { fill: #2e2e33 } .eye { fill: #ececf0 }
+    @media (prefers-color-scheme: dark) {
+      .band { fill: #c2c2c9 } .body { fill: #ececef } .eye { fill: #5e5e66 }
+    }
+  </style>
+  <path class="band" d="M119 600C111 631 104 660 98 690C94 709 99 726 114 741C166 795 330 818 512 818C694 818 858 795 910 741C925 726 930 709 926 690C920 660 913 631 905 600Z"></path>
+  <path class="body" d="M119 600C143 504 174 417 221 349C263 289 319 244 369 238C392 235 411 239 432 248C460 229 484 217 512 217C540 217 565 229 593 248C614 239 633 235 655 238C706 244 762 289 804 349C851 417 881 504 905 600C909 620 878 641 830 657C757 682 641 697 512 697C383 697 267 682 194 657C146 641 115 620 119 600Z"></path>
+  <ellipse class="eye" cx="403.2" cy="521.8" rx="36.8" ry="53.3"></ellipse>
+  <ellipse class="eye" cx="628.1" cy="521.8" rx="36.8" ry="53.3"></ellipse>
+</svg>
