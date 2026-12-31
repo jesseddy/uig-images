@@ -1,0 +1,17 @@
+<svg viewBox="-0.5 0 179 179" width="512" height="512" class="position-absolute top-50 start-50 translate-middle" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="-0.5" y="0" width="179" height="179" fill="#000000"/>
+                                    <g filter="url(#filter0_d)">
+                                        <path fill-rule="evenodd" clip-rule="evenodd" d="M9.95315 22.2847C1.50269 34.9316 1.50269 52.5373 1.50269 87.7487C1.50269 122.96 1.50269 140.565 9.95315 153.213C13.6114 158.688 18.3123 163.388 23.7873 167.047C36.4343 175.497 54.04 175.497 89.2514 175.497C124.463 175.497 142.068 175.497 154.715 167.047C160.19 163.388 164.891 158.688 168.549 153.213C177 140.565 177 122.96 177 87.7487C177 52.5373 177 34.9316 168.549 22.2847C164.891 16.8096 160.19 12.1087 154.715 8.45046C142.068 0 124.463 0 89.2514 0C54.04 0 36.4343 0 23.7873 8.45046C18.3123 12.1087 13.6114 16.8096 9.95315 22.2847ZM85.082 24.1828H92.2247L110.76 58.3594L131.787 40.3904L136.609 45.2121L118.619 66.2173L152.816 84.7736V91.9172L118.722 77.6694L136.322 130.572L131.252 135.642L110.624 85.5712L92.4428 151.315H85.4317L99.4706 85.3764L46.756 135.151L41.8478 130.243L91.6013 77.5075L25.6836 91.5671V84.5555L91.406 66.3538L41.3557 45.7469L46.4261 40.6763L99.3087 58.2555L85.082 24.1828ZM46.7823 42.1818L101.638 60.4167L46.7823 42.1818ZM151.499 85.5571L151.499 89.9406V85.5571L116.56 66.5977L151.499 85.5571ZM91.4411 25.4991H87.0576H91.4411L110.379 60.4167L91.4411 25.4991Z" fill="white"></path>
+                                    </g>
+                                    <defs>
+                                        <filter id="filter0_d" x="0.502686" y="0" width="177.497" height="178.497" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+                                            <feFlood flood-opacity="0" result="BackgroundImageFix"></feFlood>
+                                            <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"></feColorMatrix>
+                                            <feOffset dy="2"></feOffset>
+                                            <feGaussianBlur stdDeviation="0.5"></feGaussianBlur>
+                                            <feComposite in2="hardAlpha" operator="out"></feComposite>
+                                            <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.15 0"></feColorMatrix>
+                                            <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow"></feBlend>
+                                            <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow" result="shape"></feBlend>
+                                        </filter>
+                                    </defs>
+                                </svg>
